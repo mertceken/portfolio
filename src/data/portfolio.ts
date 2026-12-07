@@ -1,0 +1,201 @@
+export const profile = {
+  name: "Mert Çeken",
+  title: "Full-Stack .NET Geliştirici",
+  city: "İstanbul",
+  district: "Maltepe",
+  country: "Türkiye",
+  timezone: "Europe/Istanbul",
+  birthdate: "08.08.1993",
+  available: true,
+  replyWithin: "24 saat",
+  links: {
+    github: "https://github.com/mertceken",
+    linkedin: "https://www.linkedin.com/in/mert-%C3%A7eken-196a3199",
+    mail:"mertceken12@gmail.com"
+  },
+};
+
+export const techStack = [
+  {
+    category: "Diller",
+    items: ["C#", "TypeScript", "JavaScript", "SQL", "Python"],
+  },
+  {
+    category: "Backend",
+    items: [
+      ".NET",
+      "ASP.NET Core",
+      "Web API",
+      "Entity Framework Core",
+      "Dapper",
+      "LINQ",
+      "MediatR",
+    ],
+  },
+  {
+    category: "Frontend",
+    items: [
+      "Angular",
+      "React",
+      "HTML5",
+      "CSS3",
+      "PrimeNG",
+    ],
+  },
+  {
+    category: "Veritabanı",
+    items: [
+      "Microsoft SQL Server",
+      "T-SQL",
+      "Stored Procedures",
+      "Dataverse",
+    ],
+  },
+  {
+    category: "Mimari & Tasarım",
+    items: [
+      "Clean Architecture",
+      "CQRS",
+      "SOLID",
+      "Design Patterns",
+      "Repository Pattern",
+      "Unit of Work",
+      "RESTful API",
+      "Dependency Injection",
+    ],
+  },
+  {
+    category: "DevOps & Araçlar",
+    items: [
+      "Docker",
+      "Azure DevOps",
+      "Git",
+      "GitHub",
+      "TFS",
+      "Swagger / OpenAPI",
+      "Graylog",
+      "Postman",
+    ],
+  },
+  {
+    category: "Test & Kod Kalitesi",
+    items: [
+      "xUnit",
+      "Moq",
+      "Unit Testing",
+      "Code Review",
+    ],
+  },
+  {
+    category: "AI & Veri İşleme",
+    items: [
+      "Machine Learning",
+      "Scikit-learn",
+      "FastAPI",
+      "OCR",
+      "Tesseract",
+      "PdfPig",
+    ],
+  },
+  {
+    category: "Low-Code Platformlar",
+    items: [
+      "Microsoft Power Apps",
+      "Microsoft Dataverse",
+    ],
+  },
+];
+
+export const workExperiences = [
+  {
+    id: "exp_03",
+    company: "REA Teknoloji",
+    position: "Kıdemli .NET / Full Stack Yazılım Geliştirici",
+    location: "İstanbul, Türkiye",
+    startDate: "Mart 2022",
+    endDate: "Mart 2026",
+    isCurrent: false,
+    description:
+      "Otomotiv, denizcilik, havacılık ve depo yönetimi gibi farklı sektörlere yönelik kurumsal yazılım uygulamaları geliştirdim. Analizden canlı ortama geçişe kadar uçtan uca yazılım geliştirme süreçlerinde aktif rol aldım.",
+    responsibilities: [
+      "Kurumsal backend ve frontend uygulamalarının geliştirilmesi ve bakımının yapılması.",
+      "Ürün sahipleri ve iş analistleriyle birlikte iş gereksinimlerinin analiz edilmesi.",
+      "Teknik çözümlerin, API sözleşmelerinin ve veritabanı yapılarının tasarlanması.",
+      "CQRS ve Unit of Work tasarım desenleri kullanılarak backend servislerinin geliştirilmesi.",
+      "Performans açısından kritik backend servislerinin ve SQL sorgularının optimize edilmesi.",
+      "Birim ve entegrasyon testlerinin geliştirilmesi.",
+      "Canlı ortam sorunlarının analiz edilmesi ve yazılım hatalarının giderilmesi.",
+      "Sprint planlama, iş tahminleme ve kod inceleme süreçlerine katılım sağlanması.",
+      "Junior ve Mid-Level yazılım geliştiricilere teknik konularda rehberlik edilmesi.",
+    ],
+    stack: [
+      "C#",
+      ".NET 6/7/8",
+      "ASP.NET Core",
+      "Web API",
+      "Entity Framework Core",
+      "Dapper",
+      "SQL Server",
+      "T-SQL",
+      "Angular",
+      "React",
+      "TypeScript",
+      "CQRS",
+      "MediatR",
+      "Unit of Work",
+      "Docker",
+      "Azure DevOps",
+      "xUnit",
+      "Moq",
+      "Agile/Scrum",
+    ],
+  },
+  {
+    id: "exp_02",
+    company: "BT Bilgi Teknolojileri",
+    position: "Full Stack Yazılım Geliştirici",
+    location: "İstanbul, Türkiye",
+    startDate: "Ocak 2020",
+    endDate: "Şubat 2022",
+    isCurrent: false,
+    description:
+      "Vodafone Türkiye ekibi bünyesinde SolarWinds özelleştirme projelerinde görev alarak müşteriye özel sistem izleme ve yönetim çözümleri geliştirdim.",
+    responsibilities: [
+      "SolarWinds platformu üzerinde müşteriye özel izleme çözümlerinin geliştirilmesi.",
+      "ASP.NET MVC ve ASP.NET Core kullanılarak backend servislerinin geliştirilmesi.",
+      "SQL tabanlı veri işleme çözümlerinin geliştirilmesi.",
+      "Canlı ortama geçiş süreçlerinde operasyon ekipleriyle koordinasyon sağlanması.",
+      "Canlı ortam desteğinin sağlanması ve teknik sorunların giderilmesi.",
+    ],
+    stack: [
+      "C#",
+      "ASP.NET MVC",
+      "ASP.NET Core",
+      "SQL Server",
+      "SolarWinds",
+    ],
+  },
+  {
+    id: "exp_01",
+    company: "Coden Bilişim",
+    position: ".NET Yazılım Geliştirici",
+    location: "İstanbul, Türkiye",
+    startDate: "Mayıs 2019",
+    endDate: "Kasım 2019",
+    isCurrent: false,
+    description:
+      ".NET tabanlı doküman ve iş akışı yönetim platformu olan eBA üzerinde kurumsal iş süreçlerine yönelik form ve iş akışı çözümleri geliştirdim.",
+    responsibilities: [
+      "ASP.NET kullanılarak kurumsal iş formlarının geliştirilmesi.",
+      "İş süreçlerinin ve iş akışı kurallarının yazılımsal olarak uygulanması.",
+      "SQL Server tabanlı veritabanı çözümlerinin geliştirilmesi.",
+    ],
+    stack: [
+      "C#",
+      "ASP.NET",
+      "SQL Server",
+      "eBA",
+      "Workflow Management",
+    ],
+  },
+];
